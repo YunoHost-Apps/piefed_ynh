@@ -8,7 +8,7 @@ name = "PieFed"
 description.en = "Federated forum and link aggregator, for your community"
 description.fr = "Forum and aggrégateur de liens fédéré, pour votre communauté"
 
-version = "1.9.4~ynh1"
+version = "1.9.5~ynh1"
 
 maintainers = ["tituspijean"]
 
@@ -47,8 +47,8 @@ ram.runtime = "3G"
     [resources.sources]
 
         [resources.sources.main]
-        url = "https://codeberg.org/rimu/pyfedi/archive/v1.9.4.tar.gz"
-        sha256 = "fc6b3ffdb5248614c00dea3b3960acd00505eb311417d68baab101b0fc29d63c"
+        url = "https://codeberg.org/rimu/pyfedi/archive/v1.9.5.tar.gz"
+        sha256 = "c93f3f1b8989c1ec2c5614f0efabb087e1e31b029e5056cc9fbb4c6a868867d2"
         autoupdate.strategy = "latest_forgejo_release"
 
     [resources.system_user]
